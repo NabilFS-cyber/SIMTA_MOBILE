@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.Simtamobile">
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.mahasiswa.dashboard.MahasiswaDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.guidance.GuidanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.guidance.AddGuidanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.proposal.AddProposalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.schedule.ScheduleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.document.UploadDocumentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.koor.KoorDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.koor.KoorDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.koordinator.sidang.JadwalSidangActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.koordinator.sidang.KoorPlottingSidangActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.document.PdfViewerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.koor.KoorVerifikasiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.koor.KoorPlottingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.koor.KoorPenjadwalanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.schedule.AddScheduleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AdminMonitoringDokumenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AdminUsersActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Simtamobile" />
+        <activity
+            android:name=".ui.admin.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.kaprodi.KaprodiDashboardActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.kaprodi.KaprodiStatistikActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.dosen.DosenDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dosen.DosenDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dosen.DosenKelayakanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dosen.DosenGradeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dosen.DosenReviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dosen.DosenValidasiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dosen.DosenListMahasiswaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.dosen.DosenGuidanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.mahasiswa.MahasiswaMonitoringActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.mahasiswa.MhsNilaiActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

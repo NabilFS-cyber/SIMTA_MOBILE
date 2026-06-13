@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_pengajuan"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Pengajuan TA" />
+        <item
+            android:id="@+id/nav_bimbingan"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Log Bimbingan" />
+        <item
+            android:id="@+id/nav_tahapan"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Tahapan Akademik" />
+        <item
+            android:id="@+id/nav_unggah"
+            android:icon="@android:drawable/ic_menu_upload"
+            android:title="Unggah Dokumen" />
+        <item
+            android:id="@+id/nav_monitoring"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Monitoring TA" />
+    </group>
+
+    <item android:title="">
+        <menu>
+                        <item
+                android:id="@+id/nav_change_password"
+                android:icon="@drawable/ic_user_modern"
+                android:title="Ganti Password" />
+<item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_menu_revert"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>

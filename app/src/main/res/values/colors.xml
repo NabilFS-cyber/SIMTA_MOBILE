@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Emerald Palette (from Web simta.css) -->
+    <color name="emerald_50">#F0FDF4</color>
+    <color name="emerald_100">#D1FAE5</color>
+    <color name="emerald_200">#6EE7B7</color>
+    <color name="emerald_500">#10B981</color>
+    <color name="emerald_600">#059669</color>
+    <color name="emerald_700">#047857</color>
+    <color name="emerald_800">#065F46</color>
+    <color name="emerald_900">#064E3B</color>
+
+    <!-- General Colors -->
+    <color name="black">#1E293B</color> <!-- Slate-800 -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray_800">#1E293B</color>
+    <color name="gray_700">#334155</color>
+    <color name="gray_600">#475569</color>
+    <color name="gray_500">#64748B</color> <!-- Slate-500 -->
+    <color name="gray_400">#94A3B8</color>
+    <color name="gray_300">#CBD5E1</color>
+    <color name="gray_200">#E2E8F0</color> <!-- Slate-200 -->
+    <color name="background_light">#F0FDF4</color> <!-- bg-body from css -->
+    
+    <!-- Status Colors (Bootstrap mapping) -->
+    <color name="success">#198754</color>
+    <color name="success_subtle">#D1E7DD</color>
+    <color name="danger">#DC3545</color>
+    <color name="danger_subtle">#F8D7DA</color>
+    <color name="warning">#FFC107</color>
+    <color name="warning_subtle">#FFF3CD</color>
+    <color name="info">#0DCAF0</color>
+    <color name="info_subtle">#CFF4FC</color>
+</resources>

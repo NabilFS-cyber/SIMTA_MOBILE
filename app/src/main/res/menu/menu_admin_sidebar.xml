@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_monitoring"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Verifikasi Dokumen Akhir" />
+        <item
+            android:id="@+id/nav_master_pengguna"
+            android:icon="@drawable/ic_user_modern"
+            android:title="Manajemen Pengguna" />
+    </group>
+
+    <item android:title="">
+        <menu>
+                        <item
+                android:id="@+id/nav_change_password"
+                android:icon="@drawable/ic_user_modern"
+                android:title="Ganti Password" />
+<item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_menu_revert"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>
